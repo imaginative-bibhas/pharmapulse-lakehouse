@@ -46,4 +46,5 @@ print(f"Landing path: /Volumes/{CATALOG}/landing/raw")
 
 # COMMAND ----------
 
+display('result')
 display(spark.sql(f"SHOW SCHEMAS IN {CATALOG}"))
